@@ -1,11 +1,12 @@
 :root{
-  --bg:#070A0F;
-  --panel:#0B1220;
-  --panel2:#0A101C;
+  --bg:#08060B;
+  --panel:#120E17;
+  --panel2:#0E0B12;
+  --gold-deep:#C6962A;
   --text:#EAF0FF;
   --muted:#A7B2CC;
-  --gold:#F5B700;
-  --line:rgba(245,183,0,.18);
+  --gold:#E9B636;
+  --line:rgba(233,182,54,.18);
   --shadow: 0 24px 70px rgba(0,0,0,.55);
   --radius: 18px;
 }
@@ -16,7 +17,7 @@ body{
   margin:0;
   font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   background:
-    radial-gradient(900px 500px at 20% 10%, rgba(245,183,0,.10), transparent 60%),
+    radial-gradient(900px 500px at 20% 10%, rgba(233,182,54,.10), transparent 60%),
     radial-gradient(700px 420px at 90% 20%, rgba(120,150,255,.10), transparent 60%),
     var(--bg);
   color:var(--text);
@@ -40,7 +41,7 @@ a{ color:inherit; text-decoration:none; }
 .brand__mark{
   width:36px; height:36px; display:grid; place-items:center;
   border-radius:12px;
-  background: linear-gradient(145deg, rgba(245,183,0,.22), rgba(245,183,0,.05));
+  background: linear-gradient(145deg, rgba(233,182,54,.22), rgba(233,182,54,.05));
   border:1px solid var(--line);
   font-weight:800;
   font-size:13px;
@@ -66,7 +67,7 @@ a{ color:inherit; text-decoration:none; }
   display:inline-flex; align-items:center; justify-content:center;
   padding:12px 16px;
   border-radius:14px;
-  background: linear-gradient(145deg, rgba(245,183,0,.20), rgba(245,183,0,.07));
+  background: linear-gradient(145deg, rgba(233,182,54,.20), rgba(233,182,54,.07));
   border:1px solid var(--line);
   color:var(--text);
   font-weight:700;
@@ -90,7 +91,7 @@ a{ color:inherit; text-decoration:none; }
   display:inline-block;
   padding:8px 12px;
   border-radius:999px;
-  background: rgba(245,183,0,.10);
+  background: rgba(233,182,54,.10);
   border:1px solid var(--line);
   color: var(--muted);
   font-weight:600;
@@ -102,7 +103,12 @@ a{ color:inherit; text-decoration:none; }
   line-height: 1.05;
   letter-spacing:-.6px;
 }
-.accent{ color: var(--gold); }
+.accent{
+  color: var(--gold);
+  background: linear-gradient(180deg, var(--gold) 30%, var(--gold-deep));
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 .subtext{
   margin:0 0 18px;
   color: var(--muted);
@@ -136,7 +142,7 @@ a{ color:inherit; text-decoration:none; }
 .glass{
   padding:22px;
   background:
-    radial-gradient(500px 240px at 30% 10%, rgba(245,183,0,.12), transparent 60%),
+    radial-gradient(500px 240px at 30% 10%, rgba(233,182,54,.12), transparent 60%),
     rgba(7,10,15,.35);
 }
 .glass h3{ margin:0 0 12px; letter-spacing:.2px; }
@@ -186,7 +192,7 @@ a{ color:inherit; text-decoration:none; }
 .card p{ margin:0 0 12px; color: var(--muted); line-height:1.65; }
 .bullets{ margin:0; padding-left:18px; color: var(--muted); line-height:1.7; }
 .card--muted{
-  background: rgba(245,183,0,.06);
+  background: rgba(233,182,54,.06);
   border:1px solid var(--line);
 }
 
@@ -227,12 +233,12 @@ a{ color:inherit; text-decoration:none; }
   border: 1px solid rgba(255,255,255,.06);
   transition: transform .15s ease;
 }
-.work:hover{ transform: translateY(-2px); border-color: rgba(245,183,0,.25); }
+.work:hover{ transform: translateY(-2px); border-color: rgba(233,182,54,.25); }
 .work__tag{
   display:inline-block;
   padding:6px 10px;
   border-radius:999px;
-  background: rgba(245,183,0,.10);
+  background: rgba(233,182,54,.10);
   border:1px solid var(--line);
   color: var(--muted);
   font-size:12px;
@@ -276,7 +282,7 @@ input, select, textarea{
   color: var(--text);
   outline: none;
 }
-input:focus, select:focus, textarea:focus{ border-color: rgba(245,183,0,.35); }
+input:focus, select:focus, textarea:focus{ border-color: rgba(233,182,54,.35); }
 .form__note{ margin:10px 0 0; color: var(--muted); font-size:12px; }
 
 .footer{
@@ -318,7 +324,7 @@ input:focus, select:focus, textarea:focus{ border-color: rgba(245,183,0,.35); }
 }
 .work--cta{
   justify-content:center;
-  background: linear-gradient(160deg, rgba(245,183,0,.12), rgba(245,183,0,.03));
+  background: linear-gradient(160deg, rgba(233,182,54,.12), rgba(233,182,54,.03));
   border:1px solid var(--line);
 }
 .work--cta h3{ font-size:28px; }
